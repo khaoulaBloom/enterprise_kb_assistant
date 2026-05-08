@@ -1,0 +1,7 @@
+[server]
+# Accept larger uploads than Streamlit default (200 MB).
+maxUploadSize = 1024
+maxMessageSize = 1024
+
+[theme]
+base = "light"

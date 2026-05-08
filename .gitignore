@@ -1,0 +1,63 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+
+# Test / coverage artifacts
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Streamlit
+.streamlit/secrets.toml
+.streamlit/.cache/
+
+# Local app data
+data/uploads/*
+!data/uploads/.gitkeep
+data/uploads/users.json
+data/uploads/chat_history.json
+data/uploads/analytics_logs.json
+data/uploads/index_registry.json
+data/user_data/*
+!data/user_data/.gitkeep
+chroma_db/*
+!chroma_db/.gitkeep
+chroma_db_users/*
+!chroma_db_users/.gitkeep
+*.sqlite3
+*.db
+*.log
+*.tmp
+tmp/
+temp/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.python-version
+
+# OS files
+.DS_Store
+Thumbs.db
